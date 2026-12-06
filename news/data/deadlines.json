@@ -9,6 +9,15 @@
       ]
     },
     {
+      "date": "2027-01-30",
+      "title": "Microsoft Authenticator Credential Registration resource available for testing (passkey registration CA workaround)",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-enable-authenticator-passkey#troubleshoot-passkeys-in-authenticator",
+      "communities": [
+        "SAM",
+        "IDSP"
+      ]
+    },
+    {
       "date": "2027-02-01",
       "title": "Microsoft-provided SMS and voice authentication retirement begins (MC1528000)",
       "url": "https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement",
