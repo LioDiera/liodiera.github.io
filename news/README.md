@@ -39,3 +39,4 @@ Update an entry when its date changes. Entries with past dates are hidden automa
 ## Wording rules
 - Summarize in your own words and link to the source. Don't copy article text.
 - Keep the `impact` line neutral and factual. Don't predict support case volume or trends, and don't use internal or NDA information.
+- The `note` is shown to visitors under the day's heading. Use it only for a one-line remark about the news itself (for example "Quiet day: only doc updates."). Never put details about how the day was gathered in it (searches, access problems, rechecks, removed items).
