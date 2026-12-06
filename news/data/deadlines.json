@@ -1,0 +1,20 @@
+{
+  "deadlines": [
+    {
+      "date": "2026-12-31",
+      "title": "Exchange Online stops supporting direct Exchange ActiveSync certificate-based auth (Outlook Mobile not affected)",
+      "url": "https://techcommunity.microsoft.com/blog/exchange/retirement-of-direct-exchange-activesync-certificate-based-authentication-by-end/4517896",
+      "communities": [
+        "SAM"
+      ]
+    },
+    {
+      "date": "2027-02-01",
+      "title": "Microsoft-provided SMS and voice authentication retirement begins (MC1528000)",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement",
+      "communities": [
+        "IDSP"
+      ]
+    }
+  ]
+}

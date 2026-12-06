@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-20",
+  "note": "Catch-up entry: Ignite week (Nov 17–20) announcements from Microsoft Learn's November 2026 What's new list. Learn doesn't give a day for each item, so they are filed on the last day of Ignite.",
+  "items": [
+    {
+      "id": "ca-policy-plans",
+      "title": "Conditional Access policy plans (preview)",
+      "url": "https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-policy-plans",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "IDSP"
+      ],
+      "status": "preview",
+      "impact": "Admins can set shared users, resources and conditions once per plan and add rules under it, with templates including AI agents. Existing CA policies keep working unchanged."
+    },
+    {
+      "id": "ca-account-recovery",
+      "title": "Conditional Access for account recovery and identity-verified onboarding (preview)",
+      "url": "https://learn.microsoft.com/entra/identity/conditional-access/policy-require-identity-verification",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "IDSP"
+      ],
+      "status": "preview",
+      "impact": "CA can now target the account recovery flow, and the recovery flow can be excluded from policies that target All resources."
+    },
+    {
+      "id": "ca-require-idv",
+      "title": "Require identity verification grant control in Conditional Access (preview)",
+      "url": "https://learn.microsoft.com/entra/identity/conditional-access/policy-require-identity-verification",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "IDSP"
+      ],
+      "status": "preview",
+      "impact": "New grant control requires a Verified ID credential plus Face Check before access to protected resources."
+    },
+    {
+      "id": "idp-idv-remediation",
+      "title": "Identity verification for risk remediation in ID Protection (preview)",
+      "url": "https://learn.microsoft.com/entra/id-protection/concept-identity-protection-user-experience",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "IDSP"
+      ],
+      "status": "preview",
+      "impact": "Risk-based CA policies can require identity verification; passing it remediates user or sign-in risk."
+    },
+    {
+      "id": "credential-provenance",
+      "title": "Credential provenance and identity verification status (preview)",
+      "url": "https://learn.microsoft.com/entra/verified-id/high-assurance",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "IDSP",
+        "SAM"
+      ],
+      "status": "preview",
+      "impact": "Admins can see whether a user's identity was verified and how their credentials were registered."
+    },
+    {
+      "id": "passkey-in-recovery",
+      "title": "Register a passkey during account recovery (preview)",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-account-recovery-enable",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "SAM"
+      ],
+      "status": "preview",
+      "impact": "After identity verification, users can register a passkey in the same recovery session without a Temporary Access Pass on supported devices."
+    },
+    {
+      "id": "gsa-prelogon",
+      "title": "Pre-logon device connectivity for Private Access (preview)",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/how-to-create-device-access-profile",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "HAE"
+      ],
+      "status": "preview",
+      "impact": "Windows devices can reach domain controllers before user sign-in, which supports logon, Group Policy and expired-password changes over Private Access."
+    },
+    {
+      "id": "gsa-edge-byod",
+      "title": "Secure enterprise browser for BYOD with Edge for Business (preview)",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/concept-secure-enterprise-browser",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "HAE"
+      ],
+      "status": "preview",
+      "impact": "Users on personal Windows or macOS devices reach Private Access web apps through an Edge work profile, with no Global Secure Access client."
+    },
+    {
+      "id": "gsa-signin-every-time",
+      "title": "Require sign-in every time for Private Access apps (preview)",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/concept-private-access-sign-in-every-time",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "HAE"
+      ],
+      "status": "preview",
+      "impact": "Each new connection to a sensitive private app gets a fresh CA evaluation and user verification."
+    },
+    {
+      "id": "private-connector-enh",
+      "title": "Private network connector enhancements (GA)",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/concept-connectors",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "HAE"
+      ],
+      "status": "ga",
+      "impact": "Smarter load balancing plus health reporting and diagnostics for the connectors shared by Private Access and application proxy."
+    },
+    {
+      "id": "extid-totp",
+      "title": "TOTP as an MFA method for External ID users (preview)",
+      "url": "https://learn.microsoft.com/entra/external-id/customers/concept-multifactor-authentication-customers",
+      "source": "Microsoft Learn – What's new",
+      "published": "Nov 2026",
+      "communities": [
+        "General"
+      ],
+      "status": "preview",
+      "impact": "External tenants can offer TOTP codes from Authenticator or third-party apps as a second factor. Some third-party coverage reports GA timing; Learn still lists it as preview."
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entra Auth Daily · Lio Diera</title>
+<meta name="description" content="Daily Microsoft Entra authentication news, sorted by support community: IDSP, HAE, AppEx, ADFS & WAP, SAM and CDI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 0h20a12 12 0 0 1 12 12v20H12A12 12 0 0 1 0 20z' fill='%231F2E2B'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23D9582A'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#FAF5EB; --ochre:#E9CD92; --sage:#C7DCD7; --ivory:#FBF8F1;
+  --ink:#1F2E2B; --ink2:#34514B; --accent:#D9582A; --accent-soft:#F6D2C0;
+  --line:rgba(31,46,43,.22); --line2:rgba(31,46,43,.38); --muted:#4F5F5A;
+  --card:#fff; --r:22px; --rs:12px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#141C1A; --ochre:#5A4A26; --sage:#2A3F3A; --ivory:#1C2624;
+    --ink:#EDE8DC; --ink2:#B9D2CB; --accent:#F07A4E; --accent-soft:#4A2A1C;
+    --line:rgba(237,232,220,.16); --line2:rgba(237,232,220,.3); --muted:#A9B5B1; --card:#1A2321;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans','Poppins',system-ui,sans-serif;font-size:16px;line-height:1.6}
+h1,h2,h3{font-family:'Poppins','Plus Jakarta Sans',sans-serif;line-height:1.2;margin:0;color:var(--ink)}
+a{color:var(--ink2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+.micro{font:600 .68rem Poppins,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.top{border-bottom:1px solid var(--line2)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 1rem Poppins}
+.brand svg{width:28px;height:28px}
+.home{font:600 .82rem Poppins;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:.35em 1em}
+.home:hover{background:var(--card)}
+
+.hero{padding:36px 0 18px}
+.hero h1{font-weight:800;font-size:clamp(1.9rem,4.6vw,2.9rem);letter-spacing:-.02em;margin:10px 0 8px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{margin:0;color:var(--muted);max-width:640px}
+
+/* Controls */
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.bar .wrap{display:flex;flex-direction:column;gap:10px;padding-top:10px;padding-bottom:10px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{font:600 .8rem Poppins;border:0;background:transparent;color:var(--ink);padding:.45em 1em;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.nav{display:flex;align-items:center;gap:6px;margin-left:auto}
+.nav button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);background:var(--card);color:var(--ink);cursor:pointer;font-size:1rem;display:grid;place-items:center}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav select{font:600 .8rem Poppins;border:1px solid var(--line2);border-radius:10px;padding:.45em .6em;background:var(--card);color:var(--ink);max-width:190px}
+.pills{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.pills::-webkit-scrollbar{display:none}
+.pill{flex:none;font:600 .78rem Poppins;border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:999px;padding:.38em .9em;cursor:pointer;white-space:nowrap}
+.pill .n{opacity:.6;margin-left:4px;font-weight:500}
+.pill[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pill:disabled{opacity:.4;cursor:default}
+
+main{padding:22px 0 60px}
+.dayhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.dayhead h2{font-size:clamp(1.3rem,3vw,1.7rem);font-weight:800}
+
+/* Upcoming dates */
+.upcoming{border:1px solid var(--line2);border-radius:var(--r) 0 var(--r) 0;background:var(--sage);padding:14px 18px;margin-bottom:22px}
+.upcoming h3{font-size:.95rem;margin-bottom:8px}
+.upcoming ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.upcoming li{display:flex;gap:12px;align-items:baseline;font-size:.9rem}
+.upcoming .d{flex:none;font:700 .78rem Poppins;background:var(--card);border:1px solid var(--line2);border-radius:8px;padding:.15em .55em;min-width:92px;text-align:center}
+.upcoming .soon .d{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+section.group{margin-bottom:26px}
+.ghead{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.ghead h3{font-size:1.05rem}
+.ghead .full{color:var(--muted);font-size:.85rem}
+.ghead .count{margin-left:auto;font:600 .75rem Poppins;color:var(--muted)}
+.group.action .ghead h3{color:var(--accent)}
+
+.item{background:var(--card);border:1px solid var(--line2);border-radius:var(--rs) 0 var(--rs) 0;padding:14px 18px;margin-bottom:10px}
+.action .item{border-left:4px solid var(--accent)}
+.item h4{margin:0 0 4px;font:700 1rem/1.35 'Plus Jakarta Sans',sans-serif}
+.item h4 a{color:var(--ink);text-decoration:none}
+.item h4 a:hover{text-decoration:underline}
+.item .impact{margin:6px 0 8px;color:var(--muted);font-size:.92rem}
+.item .impact b{color:var(--ink2);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.78rem}
+.chip{font:600 .7rem Poppins;border:1px solid var(--line2);border-radius:999px;padding:.12em .6em;background:var(--ivory);color:var(--ink)}
+.chip.st-ga{background:var(--sage)}
+.chip.st-preview{background:var(--ochre)}
+.chip.st-retirement,.chip.st-deprecation,.chip.st-advisory,.chip.st-breaking{background:var(--accent-soft)}
+.chip.unc{background:transparent;border-style:dashed;color:var(--accent)}
+.chip.com{background:transparent}
+.src{color:var(--muted)}
+.daysep{font:700 .8rem Poppins;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin:4px 0 8px}
+
+.empty{background:var(--ivory);border:1px dashed var(--ink2);border-radius:var(--r) 0 var(--r) 0;padding:32px;text-align:center;color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted);margin:-6px 0 18px}
+
+footer{border-top:1px solid var(--line2);padding:22px 0 36px;color:var(--muted);font-size:.82rem}
+footer p{margin:0 0 6px;max-width:760px}
+
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .nav{margin-left:0;width:100%}
+  .nav select{flex:1;max-width:none}
+  .upcoming li{flex-direction:column;gap:2px}
+  .ghead .full{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M0 0h20a12 12 0 0 1 12 12v20H12A12 12 0 0 1 0 20z" fill="#1F2E2B"/><circle cx="16" cy="16" r="6" fill="#D9582A"/></svg>
+      Lio Diera
+    </a>
+    <a class="home" href="../"><span aria-hidden="true">&larr;</span> Home</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="micro">Entra auth daily</span>
+    <h1>Entra authentication news, <em>sorted by community.</em></h1>
+    <p>A daily digest of Microsoft Entra authentication changes, previews, retirements and security research, grouped under IDSP, HAE, AppEx, ADFS &amp; WAP, SAM and CDI.</p>
+  </div>
+</section>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="row">
+      <div class="seg" role="group" aria-label="View">
+        <button type="button" id="vDay" aria-pressed="true">Day</button>
+        <button type="button" id="vWeek" aria-pressed="false">Week</button>
+      </div>
+      <div class="nav">
+        <button type="button" id="prev" aria-label="Older">&#8249;</button>
+        <label class="sr-only" for="pick">Choose date</label>
+        <select id="pick"></select>
+        <button type="button" id="next" aria-label="Newer">&#8250;</button>
+      </div>
+    </div>
+    <div class="pills" id="pills" role="group" aria-label="Filter by community"></div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap" id="out"><div class="empty">Loading…</div></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Personal project.</b> Not affiliated with, endorsed by, or speaking for Microsoft. Views are my own. Microsoft and Microsoft Entra are trademarks of the Microsoft group of companies.</p>
+    <p>Items are short summaries written from public sources and link to the original. Check the linked source before acting. Items marked <i>unconfirmed</i> were not verified against an official Microsoft source.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var COMMUNITIES=[
+    {id:'IDSP',name:'Identity security & protection'},
+    {id:'HAE',name:'Hybrid auth'},
+    {id:'AppEx',name:'Apps & app integration'},
+    {id:'ADFS & WAP',name:'Federation'},
+    {id:'SAM',name:'Strong auth'},
+    {id:'CDI',name:'Cloud device identity'},
+    {id:'General',name:'Everything else'}
+  ];
+  var ACTION_STATUSES={retirement:1,deprecation:1,advisory:1,breaking:1};
+  var STATUS_LABEL={ga:'GA',preview:'Preview',retirement:'Retirement',deprecation:'Deprecation',advisory:'Advisory',breaking:'Breaking change',update:'Update',research:'Research'};
+
+  var out=document.getElementById('out'), pick=document.getElementById('pick');
+  var pillsEl=document.getElementById('pills');
+  var state={view:'day',key:null,filter:'All'};
+  var days=[], cache={}, deadlines=[];
+
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+  var saved=store('entraNewsFilter'); if(saved)state.filter=saved;
+
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function safeUrl(u){return /^https:\/\//i.test(u||'')?u:'#';}
+  function d(s){return new Date(s+'T00:00:00');}
+  function iso(t){return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');}
+  function fmt(s,o){var t=d(s);return isNaN(t)?s:t.toLocaleDateString('en-US',o||{weekday:'long',month:'long',day:'numeric',year:'numeric'});}
+  function weekStart(s){var t=d(s);var w=(t.getDay()+6)%7;t.setDate(t.getDate()-w);return iso(t);}
+  function addDays(s,n){var t=d(s);t.setDate(t.getDate()+n);return iso(t);}
+  function getJSON(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
+  function loadDay(k){if(!cache[k])cache[k]=getJSON('data/days/'+k+'.json').catch(function(){return{date:k,items:[]};});return cache[k];}
+
+  function weeks(){var m={};days.forEach(function(k){m[weekStart(k)]=1;});return Object.keys(m).sort().reverse();}
+  function keys(){return state.view==='day'?days:weeks();}
+
+  function readHash(){
+    var h=location.hash.replace(/^#/,''), m=h.match(/^(day|week)=(\d{4}-\d{2}-\d{2})$/);
+    if(m){state.view=m[1];state.key=m[1]==='week'?weekStart(m[2]):m[2];}
+  }
+  function writeHash(){var h='#'+state.view+'='+state.key;if(location.hash!==h)history.replaceState(null,'',h);}
+
+  function fillPicker(){
+    var ks=keys();
+    pick.innerHTML=ks.map(function(k){
+      var label=state.view==='day'?fmt(k,{weekday:'short',month:'short',day:'numeric',year:'numeric'}):'Week of '+fmt(k,{month:'short',day:'numeric',year:'numeric'});
+      return '<option value="'+k+'">'+esc(label)+'</option>';
+    }).join('');
+    if(ks.indexOf(state.key)===-1)state.key=ks[0];
+    pick.value=state.key;
+    var i=ks.indexOf(state.key);
+    document.getElementById('next').disabled=i<=0;
+    document.getElementById('prev').disabled=i>=ks.length-1;
+    document.getElementById('vDay').setAttribute('aria-pressed',state.view==='day');
+    document.getElementById('vWeek').setAttribute('aria-pressed',state.view==='week');
+  }
+
+  function inFilter(it){return state.filter==='All'||(it.communities||[]).indexOf(state.filter)!==-1;}
+  // Items listed under several communities show once: under the active filter, else under their first community.
+  function primary(it){var cs=it.communities||[];return state.filter!=='All'&&cs.indexOf(state.filter)!==-1?state.filter:(cs[0]||'General');}
+  function isAction(it){return !!(ACTION_STATUSES[it.status]||it.deadline||it.action);}
+
+  function renderPills(items){
+    var counts={All:items.length};
+    items.forEach(function(it){(it.communities||[]).forEach(function(c){counts[c]=(counts[c]||0)+1;});});
+    pillsEl.innerHTML=['All'].concat(COMMUNITIES.map(function(c){return c.id;})).map(function(id){
+      var n=counts[id]||0;
+      return '<button type="button" class="pill" data-id="'+esc(id)+'" aria-pressed="'+(state.filter===id)+'"'+(n||id==='All'||state.filter===id?'':' disabled')+'>'+esc(id)+'<span class="n">'+n+'</span></button>';
+    }).join('');
+  }
+
+  function itemHTML(it,showDay){
+    var st=it.status&&STATUS_LABEL[it.status]?'<span class="chip st-'+esc(it.status)+'">'+STATUS_LABEL[it.status]+'</span>':'';
+    var dl=it.deadline?'<span class="chip st-retirement">Due '+esc(fmt(it.deadline,{month:'short',day:'numeric',year:'numeric'}))+'</span>':'';
+    var unc=it.unconfirmed?'<span class="chip unc">unconfirmed</span>':'';
+    var com=(it.communities||[]).map(function(c){return'<span class="chip com">'+esc(c)+'</span>';}).join('');
+    var pub=it.published?' · '+esc(it.published):'';
+    return '<article class="item">'+
+      '<h4><a href="'+esc(safeUrl(it.url))+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></h4>'+
+      (it.impact?'<p class="impact"><b>Impact:</b> '+esc(it.impact)+'</p>':'')+
+      '<div class="tags">'+st+dl+unc+com+'<span class="src">'+esc(it.source||'')+pub+'</span></div>'+
+    '</article>';
+  }
+
+  function groupHTML(title,sub,items,cls){
+    if(!items.length)return'';
+    return '<section class="group'+(cls?' '+cls:'')+'"><div class="ghead"><h3>'+esc(title)+'</h3>'+(sub?'<span class="full">'+esc(sub)+'</span>':'')+'<span class="count">'+items.length+'</span></div>'+
+      items.map(function(it){return itemHTML(it);}).join('')+'</section>';
+  }
+
+  function upcomingHTML(){
+    var today=iso(new Date()), soon=addDays(today,30), horizon=addDays(today,120);
+    var list=deadlines.filter(function(x){return x.date>=today&&x.date<=horizon&&(state.filter==='All'||(x.communities||[]).indexOf(state.filter)!==-1);})
+      .sort(function(a,b){return a.date.localeCompare(b.date);});
+    if(!list.length)return'';
+    return '<aside class="upcoming"><h3>Upcoming dates</h3><ul>'+list.map(function(x){
+      return '<li class="'+(x.date<=soon?'soon':'')+'"><span class="d">'+esc(fmt(x.date,{month:'short',day:'numeric',year:'numeric'}))+'</span><span>'+
+        (x.url?'<a href="'+esc(safeUrl(x.url))+'" target="_blank" rel="noopener">'+esc(x.title)+'</a>':esc(x.title))+'</span></li>';
+    }).join('')+'</ul></aside>';
+  }
+
+  function dedupe(items){var seen={};return items.filter(function(it){var k=it.id||it.url;if(seen[k])return false;seen[k]=1;return true;});}
+
+  function render(){
+    fillPicker(); writeHash();
+    var dayKeys=state.view==='day'?[state.key]:days.filter(function(k){return weekStart(k)===state.key;});
+    Promise.all(dayKeys.map(loadDay)).then(function(docs){
+      var all=dedupe([].concat.apply([],docs.map(function(x){return x.items||[];})));
+      renderPills(all);
+      var items=all.filter(inFilter);
+      var head=state.view==='day'?fmt(state.key):'Week of '+fmt(state.key,{month:'long',day:'numeric',year:'numeric'})+' – '+fmt(addDays(state.key,6),{month:'long',day:'numeric'});
+      var html='<div class="dayhead"><h2>'+esc(head)+'</h2><span class="micro">'+items.length+(items.length===1?' item':' items')+'</span></div>';
+      var notes=docs.map(function(x){return x.note;}).filter(Boolean);
+      if(notes.length)html+='<p class="note">'+notes.map(esc).join(' ')+'</p>';
+      html+=upcomingHTML();
+      if(!items.length){
+        html+='<div class="empty">'+(all.length?'No items for '+esc(state.filter)+' here.':'Nothing new on this '+(state.view==='day'?'day':'week')+'.')+'</div>';
+      }else{
+        html+=groupHTML('Action / deadlines','Retirements, enforcement dates, breaking changes, advisories',items.filter(isAction),'action');
+        COMMUNITIES.forEach(function(c){
+          html+=groupHTML(c.id,c.name,items.filter(function(it){return !isAction(it)&&primary(it)===c.id;}));
+        });
+      }
+      out.innerHTML=html;
+    });
+  }
+
+  pillsEl.addEventListener('click',function(e){
+    var b=e.target.closest('.pill');if(!b||b.disabled)return;
+    state.filter=b.getAttribute('data-id');store('entraNewsFilter',state.filter);render();
+  });
+  document.getElementById('vDay').addEventListener('click',function(){if(state.view==='day')return;state.view='day';state.key=days.filter(function(k){return weekStart(k)===state.key;})[0];render();});
+  document.getElementById('vWeek').addEventListener('click',function(){if(state.view==='week')return;state.view='week';state.key=weekStart(state.key);render();});
+  pick.addEventListener('change',function(){state.key=pick.value;render();});
+  function step(n){var ks=keys(),i=ks.indexOf(state.key)+n;if(i>=0&&i<ks.length){state.key=ks[i];render();}}
+  document.getElementById('prev').addEventListener('click',function(){step(1);});
+  document.getElementById('next').addEventListener('click',function(){step(-1);});
+  window.addEventListener('hashchange',function(){readHash();render();});
+
+  Promise.all([getJSON('data/index.json'),getJSON('data/deadlines.json').catch(function(){return{deadlines:[]};})]).then(function(r){
+    days=(r[0].days||[]).map(function(x){return typeof x==='string'?x:x.date;}).sort().reverse();
+    deadlines=r[1].deadlines||[];
+    if(!days.length){out.innerHTML='<div class="empty">No news yet.</div>';return;}
+    readHash(); if(!state.key)state.key=days[0];
+    render();
+  }).catch(function(){out.innerHTML='<div class="empty">Couldn\'t load the news data. Try refreshing.</div>';});
+})();
+</script>
+</body>
+</html>

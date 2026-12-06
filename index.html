@@ -267,7 +267,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     document.getElementById('resultCount').textContent=list.length+' of '+pages.length+' shown';
     if(!list.length){grid.innerHTML='<div class="empty">No guides match that search yet.</div>';return;}
     grid.innerHTML=list.map(function(p,i){
-      var num='Guide '+String(pages.indexOf(p)+1).padStart(2,'0');
+      var num=p.label||('Guide '+String(pages.indexOf(p)+1).padStart(2,'0'));
       return '<a class="card" href="'+esc(href(p))+'">'+
         '<div class="thumb">'+cover(p,i)+'<span class="tag">'+num+'</span></div>'+
         '<div class="body">'+

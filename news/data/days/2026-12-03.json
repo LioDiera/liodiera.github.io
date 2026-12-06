@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "id": "huntress-devicecode-rogue-devices",
+      "title": "Device-code phishing campaign registers rogue devices in 305 Entra tenants",
+      "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+      "source": "Huntress research; BleepingComputer",
+      "published": "Dec 3, 2026",
+      "communities": [
+        "CDI",
+        "IDSP"
+      ],
+      "status": "advisory",
+      "impact": "Attackers used phished device-code tokens to register Windows devices (names like MH- plus 16 hex characters) and obtain a PRT, which can survive a password reset. Remediation order: delete the rogue devices, then revoke sessions and reset credentials. Blocking device code flow with CA where it isn't needed prevents it."
+    }
+  ]
+}
