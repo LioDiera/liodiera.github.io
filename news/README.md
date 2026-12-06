@@ -23,7 +23,7 @@ The page at `/news/` reads only these files. The daily news task adds to them. P
   ]
 }
 ```
-- `communities` values: `IDSP`, `HAE`, `AppEx`, `ADFS & WAP`, `SAM`, `CDI`, `General`. The first value is the main one. An item with several values is listed in each of those filters.
+- `communities` values: `IDSP`, `HAE`, `AppEx`, `ADFS & WAP`, `SAM`, `CDI`, `General`. These IDs stay as written in the data; the page shows `AppEx` as "Application Experience" and `ADFS & WAP` as "AD FS & WAP" (display labels live in `COMMUNITIES` in `index.html`). The first value is the main one. An item with several values is listed in each of those filters.
 - `deadline`, `unconfirmed` and `note` are optional.
 - An item goes under **Action / deadlines** when its status is `retirement`, `deprecation`, `advisory` or `breaking`, or when it has a `deadline`.
 - If a day has nothing new, write `"items": []`. The page shows "Nothing new on this day."

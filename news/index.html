@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Entra Auth Daily · Lio Diera</title>
-<meta name="description" content="Daily Microsoft Entra authentication news, sorted by support community: IDSP, HAE, AppEx, ADFS & WAP, SAM and CDI.">
+<meta name="description" content="Daily Microsoft Entra authentication news, sorted by support community: IDSP, HAE, Application Experience, AD FS & WAP, SAM and CDI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -129,7 +129,7 @@ footer p{margin:0 0 6px;max-width:760px}
   <div class="wrap">
     <span class="micro">Entra auth daily</span>
     <h1>Entra authentication news, <em>sorted by community.</em></h1>
-    <p>A daily digest of Microsoft Entra authentication changes, previews, retirements and security research, grouped under IDSP, HAE, AppEx, ADFS &amp; WAP, SAM and CDI.</p>
+    <p>A daily digest of Microsoft Entra authentication changes, previews, retirements and security research, grouped under IDSP, HAE, Application Experience, AD FS &amp; WAP, SAM and CDI.</p>
   </div>
 </section>
 
@@ -165,14 +165,15 @@ footer p{margin:0 0 6px;max-width:760px}
 <script>
 (function(){
   var COMMUNITIES=[
-    {id:'IDSP',name:'Identity security & protection'},
-    {id:'HAE',name:'Hybrid auth'},
-    {id:'AppEx',name:'Apps & app integration'},
-    {id:'ADFS & WAP',name:'Federation'},
-    {id:'SAM',name:'Strong auth'},
+    {id:'IDSP',name:'MFA, Conditional Access & ID Protection'},
+    {id:'HAE',name:'Hybrid auth & network access'},
+    {id:'AppEx',label:'Application Experience',name:'Apps & app integration'},
+    {id:'ADFS & WAP',label:'AD FS & WAP',name:'AD FS & Web Application Proxy'},
+    {id:'SAM',name:'Passwordless & strong auth'},
     {id:'CDI',name:'Cloud device identity'},
     {id:'General',name:'Everything else'}
   ];
+  function label(id){for(var i=0;i<COMMUNITIES.length;i++){if(COMMUNITIES[i].id===id)return COMMUNITIES[i].label||id;}return id;}
   var ACTION_STATUSES={retirement:1,deprecation:1,advisory:1,breaking:1};
   var STATUS_LABEL={ga:'GA',preview:'Preview',retirement:'Retirement',deprecation:'Deprecation',advisory:'Advisory',breaking:'Breaking change',update:'Update',research:'Research'};
 
@@ -228,7 +229,7 @@ footer p{margin:0 0 6px;max-width:760px}
     items.forEach(function(it){(it.communities||[]).forEach(function(c){counts[c]=(counts[c]||0)+1;});});
     pillsEl.innerHTML=['All'].concat(COMMUNITIES.map(function(c){return c.id;})).map(function(id){
       var n=counts[id]||0;
-      return '<button type="button" class="pill" data-id="'+esc(id)+'" aria-pressed="'+(state.filter===id)+'"'+(n||id==='All'||state.filter===id?'':' disabled')+'>'+esc(id)+'<span class="n">'+n+'</span></button>';
+      return '<button type="button" class="pill" data-id="'+esc(id)+'" aria-pressed="'+(state.filter===id)+'"'+(n||id==='All'||state.filter===id?'':' disabled')+'>'+esc(label(id))+'<span class="n">'+n+'</span></button>';
     }).join('');
   }
 
@@ -236,7 +237,7 @@ footer p{margin:0 0 6px;max-width:760px}
     var st=it.status&&STATUS_LABEL[it.status]?'<span class="chip st-'+esc(it.status)+'">'+STATUS_LABEL[it.status]+'</span>':'';
     var dl=it.deadline?'<span class="chip st-retirement">Due '+esc(fmt(it.deadline,{month:'short',day:'numeric',year:'numeric'}))+'</span>':'';
     var unc=it.unconfirmed?'<span class="chip unc">unconfirmed</span>':'';
-    var com=(it.communities||[]).map(function(c){return'<span class="chip com">'+esc(c)+'</span>';}).join('');
+    var com=(it.communities||[]).map(function(c){return'<span class="chip com">'+esc(label(c))+'</span>';}).join('');
     var pub=it.published?' · '+esc(it.published):'';
     return '<article class="item">'+
       '<h4><a href="'+esc(safeUrl(it.url))+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></h4>'+
@@ -281,7 +282,7 @@ footer p{margin:0 0 6px;max-width:760px}
       }else{
         html+=groupHTML('Action / deadlines','Retirements, enforcement dates, breaking changes, advisories',items.filter(isAction),'action');
         COMMUNITIES.forEach(function(c){
-          html+=groupHTML(c.id,c.name,items.filter(function(it){return !isAction(it)&&primary(it)===c.id;}));
+          html+=groupHTML(c.label||c.id,c.name,items.filter(function(it){return !isAction(it)&&primary(it)===c.id;}));
         });
       }
       out.innerHTML=html;
