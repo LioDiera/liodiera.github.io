@@ -118,7 +118,7 @@ footer p{margin:0 0 6px;max-width:760px}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M0 0h20a12 12 0 0 1 12 12v20H12A12 12 0 0 1 0 20z" fill="#1F2E2B"/><circle cx="16" cy="16" r="6" fill="#D9582A"/></svg>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M0 0h20a12 12 0 0 1 12 12v20H12A12 12 0 0 1 0 20z" fill="currentColor"/><circle cx="16" cy="16" r="6" fill="#D9582A"/></svg>
       Lio Diera
     </a>
     <a class="home" href="../"><span aria-hidden="true">&larr;</span> Home</a>
@@ -265,10 +265,13 @@ footer p{margin:0 0 6px;max-width:760px}
 
   function dedupe(items){var seen={};return items.filter(function(it){var k=it.id||it.url;if(seen[k])return false;seen[k]=1;return true;});}
 
+  var renderId=0;
   function render(){
     fillPicker(); writeHash();
+    var id=++renderId;
     var dayKeys=state.view==='day'?[state.key]:days.filter(function(k){return weekStart(k)===state.key;});
     Promise.all(dayKeys.map(loadDay)).then(function(docs){
+      if(id!==renderId)return; // a newer render started while this one was loading
       var all=dedupe([].concat.apply([],docs.map(function(x){return x.items||[];})));
       renderPills(all);
       var items=all.filter(inFilter);
@@ -278,7 +281,7 @@ footer p{margin:0 0 6px;max-width:760px}
       if(notes.length)html+='<p class="note">'+notes.map(esc).join(' ')+'</p>';
       html+=upcomingHTML();
       if(!items.length){
-        html+='<div class="empty">'+(all.length?'No items for '+esc(state.filter)+' here.':'Nothing new on this '+(state.view==='day'?'day':'week')+'.')+'</div>';
+        html+='<div class="empty">'+(all.length?'No items for '+esc(label(state.filter))+' here.':'Nothing new on this '+(state.view==='day'?'day':'week')+'.')+'</div>';
       }else{
         html+=groupHTML('Action / deadlines','Retirements, enforcement dates, breaking changes, advisories',items.filter(isAction),'action');
         COMMUNITIES.forEach(function(c){
