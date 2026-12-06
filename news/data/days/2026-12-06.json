@@ -1,28 +1,32 @@
 {
   "date": "2026-12-06",
-  "note": "Quiet weekend window. daily.entra.news and mc.merill.net could not be fetched directly; checked through web search instead.",
+  "note": "Quiet weekend window. Rechecked after network access was opened: MC1450134's timeline change dates from Oct 27, so it was removed.",
   "items": [
     {
       "id": "authenticator-cred-reg-resource-jan30",
       "title": "Microsoft Authenticator Credential Registration resource: testing starts Jan 30, 2027",
       "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-enable-authenticator-passkey#troubleshoot-passkeys-in-authenticator",
-      "source": "Microsoft Learn – Enable passkeys in Authenticator (via Entra.News Daily)",
+      "source": "Microsoft Learn – Enable passkeys in Authenticator (spotted via Entra.News Daily)",
       "published": "Dec 5, 2026",
-      "communities": ["SAM", "IDSP"],
+      "communities": [
+        "SAM",
+        "IDSP"
+      ],
       "status": "update",
       "deadline": "2027-01-30",
       "impact": "Tenants whose 'All resources' Conditional Access policies (for example, require approved client app or app protection policy) block passkey registration in Authenticator can exclude this dedicated resource as a workaround. The doc now says the resource arrives in January 2027 but can't be tested until Jan 30, 2027. Admins must first provision the enterprise app (app ID 6aa00308-ea33-4caa-90d6-ae905d8cb51b) and opt in users through Graph. Requires Authenticator 6.2607.4697+ (Android) or 6.8.56+ (iOS)."
     },
     {
-      "id": "mc1450134-whfb-psso-mfa-timeline",
-      "title": "WHfB and macOS Platform SSO as standalone MFA: rollout completion date moved again",
-      "url": "https://mc.merill.net/message/MC1450134",
-      "source": "Message Center MC1450134 (via Entra.News Daily and mc.merill.net)",
-      "published": "Dec 5, 2026",
-      "communities": ["SAM", "IDSP", "CDI"],
+      "id": "identifier-uri-restrictions-admin-center",
+      "title": "Identifier URI restrictions: Learn guidance moves from scripts to the Application policies page",
+      "url": "https://learn.microsoft.com/entra/identity-platform/identifier-uri-restrictions",
+      "source": "Microsoft Learn – Restrictions on identifier URIs; Configure app management policies (spotted via Entra.News Daily)",
+      "published": "Dec 6, 2026",
+      "communities": [
+        "AppEx"
+      ],
       "status": "update",
-      "unconfirmed": true,
-      "impact": "Worldwide and GCC rollout that lets Windows Hello for Business and macOS Platform SSO satisfy step-up MFA, authentication strengths and sign-in frequency on their own is now listed as finishing in mid- to late December 2026 instead of late November. Secondary sources disagree on the exact new date, and the revision date could not be checked against the Message Center. No configuration change is required."
+      "impact": "Admins now check and manage the two app ID URI restrictions ('Block identifier URIs without unique tenant identifiers' and 'Block custom identifier URIs') in Entra ID > Enterprise apps > Application policies, where they can see status, scope, enforce or report mode, and grant app or caller exceptions. Developers who get the identifier URI addition error are pointed to these exceptions or to moving the API to v2.0 tokens. SAML apps and v2.0-token apps remain exempt by default."
     }
   ]
 }
