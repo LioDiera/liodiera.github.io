@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "gsa-resilient-access-guidance",
+      "title": "New Learn guidance: resilient access and failover planning for Global Secure Access",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/concept-resilient-access",
+      "source": "Microsoft Learn – Global Secure Access docs",
+      "published": "Dec 6, 2026",
+      "communities": ["HAE"],
+      "status": "update",
+      "impact": "Global Secure Access admins get a new concept article covering built-in PoP failover, settings that can defeat it (custom DNS, firewall blocks, forced tunneling), emergency paths to Entra ID, Microsoft 365 and Private Access apps, and recovery testing at least every 90 days."
+    }
+  ]
+}
