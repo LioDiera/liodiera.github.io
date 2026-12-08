@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "id": "app-gallery-self-service-onboarding-ga-feb2027",
+      "title": "Entra App Gallery self-service onboarding: GA pushed to February 2027",
+      "url": "https://mc.merill.net/message/MC1485054",
+      "source": "Message Center MC1485054 (updated)",
+      "published": "Dec 7, 2026",
+      "communities": ["AppEx"],
+      "status": "update",
+      "deadline": "2027-02-01",
+      "unconfirmed": true,
+      "impact": "Affects ISVs submitting new apps to the Entra app gallery. The guided submission flow (SSO/provisioning validation, status tracking in the admin center) stays in public preview; worldwide GA now starts in February 2027 and should finish by end of February, instead of mid-November to late December 2026. Existing gallery apps keep the current update/removal process."
+    },
+    {
+      "id": "authenticator-ios-old-phone-prompt",
+      "title": "Authenticator on iOS: new \"Do you have your old phone?\" sign-in prompt, rollout now through end of December",
+      "url": "https://mc.merill.net/message/MC1574656",
+      "source": "Message Center MC1574656 (updated)",
+      "published": "Dec 7, 2026",
+      "communities": ["IDSP", "SAM"],
+      "status": "update",
+      "deadline": "2026-12-31",
+      "unconfirmed": true,
+      "impact": "Users who restore Microsoft Authenticator on a new iPhone (only account names restore for work/school accounts) see a prompt asking whether they still have the old phone; those with a passkey on the old phone are guided to the QR code cross-device option. Rollout began early December and is now expected to finish by end of December 2026 (previously early December) for Worldwide, GCC, GCC High and DoD."
+    }
+  ]
+}

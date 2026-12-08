@@ -9,6 +9,15 @@
       ]
     },
     {
+      "date": "2026-12-31",
+      "title": "Authenticator iOS \"Do you have your old phone?\" sign-in prompt rollout expected to complete (MC1574656)",
+      "url": "https://mc.merill.net/message/MC1574656",
+      "communities": [
+        "IDSP",
+        "SAM"
+      ]
+    },
+    {
       "date": "2027-01-30",
       "title": "Microsoft Authenticator Credential Registration resource available for testing (passkey registration CA workaround)",
       "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-enable-authenticator-passkey#troubleshoot-passkeys-in-authenticator",
@@ -23,6 +32,14 @@
       "url": "https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement",
       "communities": [
         "IDSP"
+      ]
+    },
+    {
+      "date": "2027-02-01",
+      "title": "Entra App Gallery self-service onboarding GA rollout begins, completing by end of February (MC1485054)",
+      "url": "https://mc.merill.net/message/MC1485054",
+      "communities": [
+        "AppEx"
       ]
     }
   ]
