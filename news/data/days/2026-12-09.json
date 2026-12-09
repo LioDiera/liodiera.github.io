@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-09",
+  "note": "December Patch Tuesday includes an Entra Connect fix flagged as publicly disclosed.",
+  "items": [
+    {
+      "id": "entra-connect-cve-2026-20961",
+      "title": "December Patch Tuesday: Entra Connect elevation-of-privilege fix (CVE-2026-20961), publicly disclosed",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20961",
+      "source": "MSRC Security Update Guide (via Qualys Patch Tuesday review)",
+      "published": "Dec 8, 2026",
+      "communities": ["HAE"],
+      "status": "advisory",
+      "unconfirmed": true,
+      "impact": "Hybrid tenants using Entra Connect Sync. Reports say an attacker who can edit on-premises AD accounts could take over a privileged Entra ID account through hard matching (the 'SyncJacking' technique); press reports describe a service-side block on hard matching for role-holding cloud accounts. Check the MSRC entry for any required Entra Connect update."
+    },
+    {
+      "id": "kerberos-rce-cve-2026-132566",
+      "title": "December Patch Tuesday: critical Windows Kerberos remote code execution (CVE-2026-132566)",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132566",
+      "source": "MSRC Security Update Guide (via Qualys and other Patch Tuesday reviews)",
+      "published": "Dec 8, 2026",
+      "communities": ["HAE", "CDI"],
+      "status": "advisory",
+      "unconfirmed": true,
+      "impact": "Windows systems using Kerberos, domain controllers in particular. Rated Critical; reviews describe it as network-exploitable without authentication or user interaction. Patch guidance in reviews prioritizes domain controllers."
+    },
+    {
+      "id": "authenticator-cve-2026-130243",
+      "title": "December Patch Tuesday: Microsoft Authenticator elevation-of-privilege fix (CVE-2026-130243)",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130243",
+      "source": "MSRC Security Update Guide (via Qualys Patch Tuesday review)",
+      "published": "Dec 8, 2026",
+      "communities": ["IDSP", "SAM"],
+      "status": "advisory",
+      "unconfirmed": true,
+      "impact": "Microsoft Authenticator app users. Rated Important and described as authentication bypass by spoofing; users get the fix through an app update."
+    },
+    {
+      "id": "foreign-sp-credential-block-default",
+      "title": "Block foreign service principal credentials: enabled by default, gradual rollout from Dec 7, 2026",
+      "url": "https://learn.microsoft.com/entra/identity-platform/service-principal-credential-restrictions",
+      "source": "Microsoft Learn",
+      "published": "Dec 7, 2026",
+      "communities": ["AppEx"],
+      "status": "breaking",
+      "impact": "Tenants where automation or admins add secrets or certificates directly to service principals of apps homed in another tenant. New additions fail with an error pointing to aka.ms/foreign-sp-cred-block; existing credentials and token issuance keep working, but rotations that add a credential can be blocked. Admins can grant scoped exceptions under Application policies."
+    },
+    {
+      "id": "idp-suspicious-auth-identifier-reuse",
+      "title": "ID Protection: new 'Suspicious authentication identifier reuse' risk detection",
+      "url": "https://learn.microsoft.com/entra/id-protection/concept-identity-protection-risks#suspicious-authentication-identifier-reuse",
+      "source": "Microsoft Learn",
+      "published": "Dec 9, 2026",
+      "communities": ["IDSP"],
+      "status": "update",
+      "impact": "Flags sign-ins whose correlation ID, browser ID or nonce is unusually reused across users or tenants. Calculated offline; listed with an Entra ID Free or P1 license requirement, so it can appear in tenants without P2."
+    },
+    {
+      "id": "password-reset-not-revoke-all-tokens-doc",
+      "title": "Docs clarify a password reset doesn't revoke all refresh tokens",
+      "url": "https://daily.entra.news/day/2026-12-08/",
+      "source": "Entra.News Daily (Learn doc change)",
+      "published": "Dec 8, 2026",
+      "communities": ["IDSP"],
+      "status": "update",
+      "unconfirmed": true,
+      "impact": "Admins responding to compromised accounts. Updated guidance says a password reset alone leaves some refresh tokens (including those issued to confidential clients) valid; use Revoke sessions on the user's Overview page to revoke them all."
+    },
+    {
+      "id": "sms-1f-retirement-cyot-guidance",
+      "title": "SMS single-factor sign-in retirement: custom telephony provider doesn't keep SMS sign-in",
+      "url": "https://daily.entra.news/day/2026-12-08/",
+      "source": "Entra.News Daily (Learn doc change)",
+      "published": "Dec 8, 2026",
+      "communities": ["IDSP"],
+      "status": "update",
+      "unconfirmed": true,
+      "impact": "Tenants using SMS as a single-factor sign-in method. Updated guidance says configuring your own telephony provider (CYOT) won't preserve SMS sign-in; users need to move to passkeys or another supported method."
+    },
+    {
+      "id": "gsa-windows-client-2-35-136",
+      "title": "Global Secure Access Windows client 2.35.136 no longer labeled preview",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/reference-windows-client-release-history",
+      "source": "Microsoft Learn – GSA client release history (via Entra.News Daily)",
+      "published": "Dec 8, 2026",
+      "communities": ["HAE"],
+      "status": "ga",
+      "unconfirmed": true,
+      "impact": "Admins deploying the Global Secure Access client on Windows: version 2.35.136 is now listed as a general release."
+    }
+  ]
+}
