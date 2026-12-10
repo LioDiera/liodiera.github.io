@@ -41,6 +41,14 @@
       "communities": [
         "AppEx"
       ]
+    },
+    {
+      "date": "2027-03-31",
+      "title": "App provisioning: migrate gallery connectors from OAuth Authorization Code Grant to Client Credentials",
+      "url": "https://learn.microsoft.com/entra/identity/saas-apps/facebook-work-accounts-provisioning-tutorial",
+      "communities": [
+        "AppEx"
+      ]
     }
   ]
 }

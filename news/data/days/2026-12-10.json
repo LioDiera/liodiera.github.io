@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "id": "provisioning-authcode-grant-retirement-mar2027",
+      "title": "App provisioning: OAuth 2.0 Authorization Code Grant retiring for gallery connectors, migrate to Client Credentials by Mar 31, 2027",
+      "url": "https://learn.microsoft.com/entra/identity/saas-apps/facebook-work-accounts-provisioning-tutorial",
+      "source": "Microsoft Learn – provisioning tutorials (Meta Work Accounts, Puzzel, GoTo, Vonage)",
+      "published": "Dec 9, 2026",
+      "communities": ["AppEx"],
+      "status": "retirement",
+      "deadline": "2027-03-31",
+      "impact": "Admins with SCIM provisioning jobs that authenticate with Authorization Code Grant (Meta Work Accounts was added Dec 9, alongside Puzzel, GoTo, Vonage and others) need to switch to Client Credentials. After Mar 31, 2027 those jobs may stop provisioning new users and syncing changes; SSO is not affected."
+    },
+    {
+      "id": "high-assurance-guests-federated-unsupported",
+      "title": "Identity verification journeys (preview): guests, B2B and federated users not supported",
+      "url": "https://learn.microsoft.com/entra/verified-id/high-assurance",
+      "source": "Microsoft Learn – High assurance overview, Account recovery, Require identity verification",
+      "published": "Dec 9, 2026",
+      "communities": ["IDSP", "SAM"],
+      "status": "update",
+      "impact": "Docs for account recovery, identity-verified onboarding and the Conditional Access 'Require identity verification' control now state that invited/external guests, B2B users and federated users can't use these preview journeys. Admins should scope pilot groups to eligible users only; TAP-based guest access is not a workaround."
+    },
+    {
+      "id": "idp-risky-agents-dynamic-risk",
+      "title": "ID Protection: Risky agents report with Dynamic agent risk (preview)",
+      "url": "https://learn.microsoft.com/entra/id-protection/concept-risky-agents",
+      "source": "Microsoft Learn – Risky agents (preview)",
+      "published": "Dec 9, 2026",
+      "communities": ["IDSP"],
+      "status": "preview",
+      "impact": "Agent risk now combines exposure, blast radius and runtime signals from ID Protection, Defender and Purview into one level. Existing agent-risk Conditional Access policies evaluate this combined level, so more agents may meet thresholds; the docs advise reviewing in report-only mode. P2 required during preview."
+    },
+    {
+      "id": "entra-resource-policy-preview",
+      "title": "Microsoft Entra resource policy (preview): block noncompliant Graph changes before they apply",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/help-prevent-risky-changes-before-they-happen-with-microsoft-entra-resource-poli/4580046",
+      "source": "Microsoft Entra blog",
+      "published": "Dec 9, 2026",
+      "communities": ["General", "AppEx"],
+      "status": "preview",
+      "impact": "Admins can assign built-in or custom (Rego) policies that evaluate Microsoft Graph write requests to objects such as users, apps, service principals and Conditional Access policies, in report-only or enforced mode. Existing objects aren't scanned, and not every Graph endpoint participates."
+    }
+  ]
+}
