@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-11",
+  "note": "Quiet day: documentation clarifications only.",
+  "items": [
+    {
+      "id": "refresh-token-lifetime-table-federated-public-clients",
+      "title": "Refresh token lifetimes documented per client and federation type, incl. 12-hour limit for some federated public clients",
+      "url": "https://learn.microsoft.com/entra/identity-platform/refresh-tokens#token-lifetime",
+      "source": "Microsoft Learn – Refresh tokens in the Microsoft identity platform",
+      "published": "Dec 11, 2026",
+      "communities": ["AppEx"],
+      "status": "update",
+      "impact": "Docs now state refresh token lifetime isn't configurable and list it by scenario: 90 days for member users, 24 hours for SPAs and email OTP, and 12 hours for public (non-SPA) clients used by direct SAML federation users or OIDC/social federation users when the upstream IdP returns no refresh token. Useful when apps report users being re-prompted roughly every 12 hours."
+    },
+    {
+      "id": "password-change-after-secure-signin-tap",
+      "title": "Password change after secure sign-in: Temporary Access Pass added as a supported sign-in method",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/concept-sspr-howitworks",
+      "source": "Microsoft Learn – How it works: self-service password reset",
+      "published": "Dec 10, 2026",
+      "communities": ["IDSP", "SAM"],
+      "status": "update",
+      "impact": "With 'Allow password change after secure sign-in' enabled (P1/P2, tenant-wide), users who sign in to Security info with CBA, a passkey, Authenticator phone sign-in or a TAP can set a new password without the current one. Docs add an example contrasting a forgotten password (password change) with a lost passkey (account recovery, TAP to re-register)."
+    },
+    {
+      "id": "passkey-campaign-no-nudge-in-authenticator-app",
+      "title": "Passkey registration campaign doesn't nudge users when they sign in to the Authenticator app",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-registration-campaign#frequently-asked-questions",
+      "source": "Microsoft Learn – Run a registration campaign",
+      "published": "Dec 10, 2026",
+      "communities": ["IDSP", "SAM"],
+      "status": "update",
+      "impact": "Docs clarify that users targeted by a passkey registration campaign aren't prompted to register a passkey during sign-in to the Microsoft Authenticator app; nudges appear during other interactive MFA sign-ins, including native iOS apps and mobile browsers."
+    },
+    {
+      "id": "adsync-service-account-password-doc-legacy-only",
+      "title": "Changing the ADSync service account password: article now applies only to Entra Connect 1.1.443.0 or earlier",
+      "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-change-serviceacct-pass",
+      "source": "Microsoft Learn – Entra Connect (via Entra.News Daily)",
+      "published": "Dec 11, 2026",
+      "communities": ["HAE"],
+      "status": "update",
+      "unconfirmed": true,
+      "impact": "Per the doc change, the manual encryption-key steps after an ADSync service account password change are only needed on very old Connect builds; later builds handle the key change automatically."
+    }
+  ]
+}
