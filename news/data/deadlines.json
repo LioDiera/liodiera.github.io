@@ -49,6 +49,14 @@
       "communities": [
         "AppEx"
       ]
+    },
+    {
+      "date": "2027-07-01",
+      "title": "Microsoft-provided SMS and voice authentication retired for Global Administrators and external users",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement#retirement-timeline",
+      "communities": [
+        "IDSP"
+      ]
     }
   ]
 }

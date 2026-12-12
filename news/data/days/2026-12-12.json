@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "cyot-admin-center-setup-guides",
+      "title": "SMS/voice retirement: new step-by-step guides for routing SMS and voice MFA through your own telephony provider (CYOT)",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/choose-your-own-telephony-set-up",
+      "source": "Microsoft Learn – Set up SMS and voice with your own telephony provider in the Microsoft Entra admin center",
+      "published": "Dec 12, 2026",
+      "communities": ["IDSP"],
+      "status": "update",
+      "deadline": "2027-02-01",
+      "impact": "Tenants that must keep SMS or voice after Microsoft-provided delivery retires (Feb 1, 2027; Jul 1, 2027 for Global Admins and external users) now have admin-center and API setup guides plus troubleshooting, resiliency and fraud-control articles. Setup: buy a provider offer in Microsoft Security Store, deploy an Azure Function in your subscription (billed to you), validate in Evaluation mode, then raise the traffic percentage. Target users are shared with the existing SMS/voice policy. Entra.News reports Infobip was added to the provider list alongside Soprano and Telesign; not yet confirmed on Learn."
+    },
+    {
+      "id": "risky-agents-local-windows-mde-runtime-protection",
+      "title": "ID Protection risky agents (preview): local Windows agents need Defender for Endpoint AI agent runtime protection",
+      "url": "https://learn.microsoft.com/entra/id-protection/concept-risky-agents#prerequisites",
+      "source": "Microsoft Learn – Risky agents (preview)",
+      "published": "Dec 12, 2026",
+      "communities": ["IDSP"],
+      "status": "update",
+      "impact": "Prerequisites now say runtime risk for supported agents running locally on Windows requires AI agent runtime protection in Microsoft Defender for Endpoint (preview). Docs also note existing risk-based Conditional Access policies for agents evaluate the combined Dynamic agent risk, so more agents may hit thresholds; review in report-only mode first."
+    },
+    {
+      "id": "oidc-sso-doc-metadata-url-fix",
+      "title": "OIDC SSO setup doc: metadata document URL corrected to /.well-known/openid-configuration",
+      "url": "https://learn.microsoft.com/entra/identity/enterprise-apps/add-application-portal-setup-oidc-sso#configure-oidc-sso-for-custom-non-gallery-applications",
+      "source": "Microsoft Learn – Configure OIDC SSO for gallery and custom applications",
+      "published": "Dec 11, 2026",
+      "communities": ["AppEx"],
+      "status": "update",
+      "impact": "The article previously showed the discovery path with an underscore (openid_configuration), which doesn't resolve. Anyone who copied the URL from that page should use the hyphenated openid-configuration path."
+    }
+  ]
+}
