@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "id": "kb5135566-windows-hello-ess-intune-signin",
+      "title": "December Windows 11 update (KB5135566): Windows Hello sign-in fails on some Intune devices using the ESS peripherals policy",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "source": "Microsoft 365 admin center service alert MO1587500 (as reported by BleepingComputer)",
+      "published": "Dec 11, 2026",
+      "communities": ["SAM", "CDI"],
+      "status": "advisory",
+      "unconfirmed": true,
+      "impact": "Reported to affect Intune-managed Windows 11 devices with the EnableESSwithSupportedPeripherals policy enabled: after the Dec 8 security update, some users can't sign in with Windows Hello because of a change in Enhanced Sign-in Security requirements. Microsoft is validating a workaround and working on a fix; no fix date yet. The issue isn't listed on the public Windows release health pages at this time, only in the admin center alert."
+    }
+  ]
+}
