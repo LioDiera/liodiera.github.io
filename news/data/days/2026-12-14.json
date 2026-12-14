@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "note": "Message Center timeline changes for several MFA and passkey rollouts.",
+  "items": [
+    {
+      "id": "sms-first-factor-auto-disable-mc1465763",
+      "title": "SMS first-factor sign-in auto-disable for unused or failing tenants: rollout extended to end of December 2026",
+      "url": "https://mc.merill.net/message/MC1465763",
+      "source": "Message Center MC1465763 (updated)",
+      "published": "Dec 11, 2026",
+      "communities": ["IDSP"],
+      "status": "breaking",
+      "deadline": "2026-12-31",
+      "unconfirmed": true,
+      "impact": "Tenants with SMS first-factor sign-in enabled but no SMS sign-ins in the last 30 days, or only failed ones, will have it turned off by Microsoft; rollout now finishes by end of December 2026 instead of end of November. Users who sign in only with SMS need another method. SMS for MFA and SSPR isn't affected. Admins can review activity or clear 'Use for sign-in' in the SMS authentication method policy."
+    },
+    {
+      "id": "sspr-registered-methods-enforcement-mar2027",
+      "title": "SSPR to require registered authentication methods: enforcement moved to March 2027",
+      "url": "https://mc.merill.net/message/MC1325414",
+      "source": "Message Center MC1325414 (updated)",
+      "published": "Dec 8, 2026",
+      "communities": ["IDSP"],
+      "status": "breaking",
+      "deadline": "2027-03-01",
+      "unconfirmed": true,
+      "impact": "Tenants with self-service password reset enabled (commercial and US Government clouds): SSPR will only verify users with methods they registered. Enforcement moved from November 2026 to March 2027; the message title still shows the old date. Admins should check User registration details and use the SSPR registration campaign so users have a qualifying method."
+    },
+    {
+      "id": "whfb-psso-standalone-mfa-timeline-mc1450134",
+      "title": "Windows Hello for Business and macOS Platform SSO as standalone MFA: rollout moved to Dec 2026 – Jan 2027",
+      "url": "https://mc.merill.net/message/MC1450134",
+      "source": "Message Center MC1450134 (updated)",
+      "published": "Dec 11, 2026",
+      "communities": ["SAM", "IDSP", "CDI"],
+      "status": "update",
+      "unconfirmed": true,
+      "impact": "Phase 1 (WHfB/PSSO satisfy MFA, step-up, authentication strengths and sign-in frequency) now runs early December 2026 to mid-January 2027; phase 2 (counted as MFA-capable in My Security Info) runs early to late January 2027. No configuration needed. Because the credentials are device-bound, Microsoft suggests users also register a portable method such as a synced or Authenticator passkey, and that admins review custom authentication strengths."
+    },
+    {
+      "id": "passkey-first-mfa-method-timeline-mc1450133",
+      "title": "Passkey or passwordless sign-in as first MFA method: phase 1 now starts mid-December 2026",
+      "url": "https://mc.merill.net/message/MC1450133",
+      "source": "Message Center MC1450133 (updated)",
+      "published": "Dec 11, 2026",
+      "communities": ["SAM", "IDSP"],
+      "status": "update",
+      "unconfirmed": true,
+      "impact": "Users without MFA can register a passkey or passwordless method as their first method. Phase 1 (synced passkeys, Entra passkeys on Windows, FIDO2 keys) moved to mid-December 2026 through late January 2027; phase 2 (WHfB, Platform SSO, Authenticator passkeys and phone sign-in) moved to late January through late March 2027. No action required; Microsoft suggests reviewing Conditional Access for security info registration."
+    }
+  ]
+}

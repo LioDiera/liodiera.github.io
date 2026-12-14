@@ -18,6 +18,24 @@
       ]
     },
     {
+      "date": "2026-12-31",
+      "title": "Microsoft turns off unused or failing SMS first-factor sign-in; rollout expected to complete (MC1465763)",
+      "url": "https://mc.merill.net/message/MC1465763",
+      "communities": [
+        "IDSP"
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "title": "WHfB and macOS Platform SSO as standalone MFA: phase 1 expected to complete (mid-January, MC1450134)",
+      "url": "https://mc.merill.net/message/MC1450134",
+      "communities": [
+        "SAM",
+        "IDSP",
+        "CDI"
+      ]
+    },
+    {
       "date": "2027-01-30",
       "title": "Microsoft Authenticator Credential Registration resource available for testing (passkey registration CA workaround)",
       "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-enable-authenticator-passkey#troubleshoot-passkeys-in-authenticator",
@@ -40,6 +58,14 @@
       "url": "https://mc.merill.net/message/MC1485054",
       "communities": [
         "AppEx"
+      ]
+    },
+    {
+      "date": "2027-03-01",
+      "title": "SSPR requires registered authentication methods (enforcement in March 2027, MC1325414)",
+      "url": "https://mc.merill.net/message/MC1325414",
+      "communities": [
+        "IDSP"
       ]
     },
     {
