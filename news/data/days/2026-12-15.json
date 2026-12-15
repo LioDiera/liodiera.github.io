@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "id": "gsa-connector-groups-performance-routing-preview-label-removed",
+      "title": "Private Access connector groups: Performance (lowest-latency) routing no longer marked preview",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/concept-connector-groups",
+      "source": "Microsoft Learn – Connector groups (doc update, via Entra.News Daily)",
+      "published": "Dec 14, 2026",
+      "communities": ["HAE"],
+      "status": "update",
+      "impact": "The Performance load-balancing option, which sends Private Access traffic to the connector with the lowest round-trip time, no longer has a preview label or preview-terms note in the docs. Connector load balancing still applies only to Private Access apps, not application proxy apps. No separate GA announcement was found."
+    },
+    {
+      "id": "auth-overview-sms-voice-retirement-notice",
+      "title": "Authentication methods overview now carries the SMS/voice retirement notice and advises not enabling these methods for new users",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/overview-authentication",
+      "source": "Microsoft Learn – Microsoft Entra authentication overview",
+      "published": "Dec 15, 2026",
+      "communities": ["IDSP"],
+      "status": "update",
+      "deadline": "2027-02-01",
+      "impact": "The overview now states that Microsoft-provided SMS and voice start retiring February 1, 2027, that existing users should be migrated before then, and that admins shouldn't enable these methods for new users. Timelines are unchanged."
+    }
+  ]
+}
