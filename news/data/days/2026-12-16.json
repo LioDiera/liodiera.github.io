@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "ca-assistive-agents-preview-guidance",
+      "title": "Conditional Access for assistive agents (preview): new guidance for blocking high-risk agents acting on behalf of users",
+      "url": "https://learn.microsoft.com/entra/identity/conditional-access/policy-assistive-agents",
+      "source": "Microsoft Learn",
+      "published": "Dec 16, 2026",
+      "communities": ["IDSP", "AppEx"],
+      "status": "preview",
+      "impact": "Admins can add a user-scoped Conditional Access policy (or Policy Plans rule) that blocks access through a supported high-risk assistive agent while the user's direct access keeps following existing policies. The user stays the policy subject, so policies that only target agent identities don't cover this delegated access; currently applies to local assistive agents on Windows and needs Agent 365 licensing."
+    }
+  ]
+}
