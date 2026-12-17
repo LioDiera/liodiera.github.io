@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "entra-coop-new-apps-jan2027-pocd",
+      "title": "Cross-Origin-Opener-Policy (COOP) for popup sign-in: applies to new apps created after January 31, 2027; MSAL Browser 5.27.0 adds per-request handling",
+      "url": "https://learn.microsoft.com/entra/identity-platform/how-to-prepare-app-coop-enforcement",
+      "source": "Microsoft Learn – Prepare your app for Microsoft Entra COOP",
+      "published": "Dec 16, 2026",
+      "communities": ["AppEx"],
+      "status": "breaking",
+      "deadline": "2027-01-31",
+      "impact": "Developers of browser apps that sign in through popups: Entra disconnects sign-in popups from their opener for new apps created after January 31, 2027. The fix is a COOP-compatible flow such as MSAL.js v5 with its redirect bridge page. A per-app coopEnforcement Graph property allows a temporary opt-out, and MSAL Browser 5.27.0+ can now signal per request (POCD parameter) when the enforcing header can be omitted, instead of disabling it for the whole app."
+    },
+    {
+      "id": "gsa-secure-enterprise-browser-android-preview",
+      "title": "Global Secure Access secure enterprise browser (preview) now supports Microsoft Edge on Android",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/concept-secure-enterprise-browser",
+      "source": "Microsoft Learn – Secure enterprise browser overview",
+      "published": "Dec 17, 2026",
+      "communities": ["HAE"],
+      "status": "preview",
+      "impact": "Admins can give unmanaged Android devices browser-only access to Private Access web apps and Internet Access protection through Edge work profiles, without MDM or Defender. Requires Edge 159.0.4402.56 or later and an Edge Management Service cloud policy targeting Android (GlobalSecureAccessForwardingProxyEnabled). The Entra traffic profile, compliant network checks, tenant restrictions for Entra ID and private DNS aren't supported in the preview."
+    }
+  ]
+}

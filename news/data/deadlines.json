@@ -45,6 +45,14 @@
       ]
     },
     {
+      "date": "2027-01-31",
+      "title": "Entra COOP policy applies to new apps created after this date (popup sign-in must be COOP-compatible)",
+      "url": "https://learn.microsoft.com/entra/identity-platform/how-to-prepare-app-coop-enforcement",
+      "communities": [
+        "AppEx"
+      ]
+    },
+    {
       "date": "2027-02-01",
       "title": "Microsoft-provided SMS and voice authentication retirement begins (MC1528000)",
       "url": "https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement",
