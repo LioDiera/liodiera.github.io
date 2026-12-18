@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "entra-id-cve-2026-109489-eop-cloud-mitigated",
+      "title": "MSRC publishes CVE-2026-109489: Microsoft Entra ID elevation of privilege (service-side)",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+      "source": "MSRC Security Update Guide",
+      "published": "Dec 17, 2026",
+      "communities": ["General"],
+      "status": "advisory",
+      "unconfirmed": true,
+      "impact": "Cloud-service CVE described as reliance on untrusted inputs in a security decision, letting an authorized network attacker elevate privileges in Entra ID. Reported as already mitigated by Microsoft with no customer action; severity and CVSS not yet confirmed from the MSRC page."
+    }
+  ]
+}
