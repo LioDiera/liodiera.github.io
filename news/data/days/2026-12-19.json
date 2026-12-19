@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "id": "oauth21-profile-2026-08-docs",
+      "title": "Microsoft identity platform documents an OAuth 2.1 profile (2026-08) alongside the v1.0 and v2.0 endpoints",
+      "url": "https://learn.microsoft.com/entra/identity-platform/oauth-oidc-protocol-versions",
+      "source": "Microsoft Learn",
+      "published": "Dec 18, 2026",
+      "communities": ["AppEx"],
+      "status": "update",
+      "impact": "New apps and MCP clients/servers are pointed to /oauth21/2026-08 endpoints, which require PKCE for code flows, drop implicit and ROPC grants, return iss instead of session_state and use exact redirect URI matching. Existing v1.0/v2.0 apps and access token formats don't change."
+    },
+    {
+      "id": "redirect-uri-restrictions-app-mgmt-policy",
+      "title": "New guide: restrict redirect URI schemes, domains and wildcards with app management policies",
+      "url": "https://learn.microsoft.com/entra/identity/enterprise-apps/configure-app-management-redirect-uri-restrictions",
+      "source": "Microsoft Learn",
+      "published": "Dec 18, 2026",
+      "communities": ["AppEx"],
+      "status": "update",
+      "impact": "Admins can audit or block new redirect URIs on app registrations by scheme (e.g. http), domain or wildcard, with per-platform exceptions. Existing URIs and token issuance aren't affected, but an existing wildcard URI can block saving an app update once the wildcard restriction is enforced. Graph configuration is in /beta."
+    },
+    {
+      "id": "backup-auth-saml-coverage-expanded",
+      "title": "Backup authentication system: more SAML apps listed as protected; sessions can continue up to three days in an outage",
+      "url": "https://learn.microsoft.com/entra/architecture/backup-authentication-system",
+      "source": "Microsoft Learn",
+      "published": "Dec 18, 2026",
+      "communities": ["AppEx", "IDSP"],
+      "status": "update",
+      "impact": "SP- and IdP-initiated SAML SSO is covered when apps use assertion-only signing, unencrypted assertions, the default signing algorithm and no required signed AuthnRequest; apps using response signing or algorithm overrides (noted for some Slack, Workday and FortiGate setups) aren't protected. With CA resilience defaults on, existing sessions can continue for up to three days even when sign-in frequency is set."
+    }
+  ]
+}
