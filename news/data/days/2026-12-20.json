@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": "managed-ca-block-high-risk-service-principals",
+      "title": "Microsoft-managed Conditional Access policy documented: block high-risk service principals",
+      "url": "https://learn.microsoft.com/entra/identity/conditional-access/managed-policies#block-high-risk-service-principals",
+      "source": "Microsoft Learn",
+      "published": "Dec 19, 2026",
+      "communities": ["IDSP", "AppEx"],
+      "status": "update",
+      "impact": "Eligible tenants get a managed policy that blocks token requests from single-tenant service principals that ID Protection rates high risk (multitenant apps, users and managed identities aren't covered). It starts in Report-only and Microsoft turns it on per the schedule sent to the tenant; admins can exclude service principals and review the Report-only tab in service principal sign-in logs."
+    },
+    {
+      "id": "idp-weak-common-password-detection",
+      "title": "ID Protection: 'Weak or common password used' real-time user risk detection",
+      "url": "https://learn.microsoft.com/entra/id-protection/concept-identity-protection-risks#weak-or-common-password-used",
+      "source": "Microsoft Learn",
+      "published": "Dec 19, 2026",
+      "communities": ["IDSP"],
+      "status": "update",
+      "impact": "Sign-ins with a password matching known weak or frequently compromised passwords now raise user risk in real time (riskEventType WeakCommonCredential, Entra ID P2). Users covered by user-risk policies can be prompted to remediate."
+    },
+    {
+      "id": "gsa-cloud-firewall-clients-ga-quic",
+      "title": "Global Secure Access cloud firewall GA for Windows, iOS and Android clients; new QUIC guidance",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/how-to-configure-cloud-firewall-clients",
+      "source": "Microsoft Learn",
+      "published": "Dec 19, 2026",
+      "communities": ["HAE"],
+      "status": "ga",
+      "impact": "Cloud firewall for clients is no longer preview on Windows, iOS and Android (macOS stays preview). Docs now say to keep QUIC enabled in browsers and instead acquire UDP 443 with Custom Acquire and block it with cloud firewall; the Windows client health check may still flag QUIC until it's updated."
+    },
+    {
+      "id": "native-auth-api-v2-ga",
+      "title": "External ID Native Authentication API V2 and SDKs no longer marked preview",
+      "url": "https://learn.microsoft.com/entra/identity-platform/how-to-migrate-native-authentication-v1-v2",
+      "source": "Microsoft Learn",
+      "published": "Dec 19, 2026",
+      "communities": ["AppEx"],
+      "status": "ga",
+      "impact": "Apps using embedded native authentication in external tenants can move to the V2 response-driven API (MSAL Android, Apple and JavaScript V2 entry points). V1 stays documented for existing apps; a single flow can't mix V1 and V2, and Conditional Access authentication context can be requested via the acrs claim."
+    },
+    {
+      "id": "kb5135566-windows-hello-ess-intune-signin",
+      "title": "Windows Hello sign-in issue after KB5135566 on Intune devices with the ESS peripherals policy reported resolved",
+      "url": "https://bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates",
+      "source": "BleepingComputer (status change of Dec 13 item)",
+      "published": "Dec 16, 2026",
+      "communities": ["SAM", "CDI"],
+      "status": "update",
+      "unconfirmed": true,
+      "impact": "Status change: press reports Microsoft has resolved the Windows Hello (face, fingerprint, PIN) sign-in failures on Windows 11 devices managed with the Intune 'EnableESSwithSupportedPeripherals' policy (advisory MO1587500). Not yet shown in the Windows release health resolved-issues list; check the advisory in the admin center for the fix details."
+    }
+  ]
+}
