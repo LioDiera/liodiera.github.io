@@ -91,6 +91,14 @@
       "communities": [
         "IDSP"
       ]
+    },
+    {
+      "date": "2027-12-01",
+      "title": "Seamless SSO Kerberos channel binding on by default for newly created tenants (MC1574657)",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/kerberos-channel-binding",
+      "communities": [
+        "HAE"
+      ]
     }
   ]
 }

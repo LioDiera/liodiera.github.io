@@ -1,4 +1,18 @@
 {
   "date": "2026-12-21",
-  "items": []
+  "items": [
+    {
+      "id": "seamless-sso-kerberos-channel-binding-mc1574657",
+      "title": "Seamless SSO: Kerberos channel binding policy available (report-only or enforced); default for new tenants after Dec 1, 2027",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/kerberos-channel-binding",
+      "source": "Message Center MC1574657 | Microsoft Learn",
+      "published": "Dec 1, 2026",
+      "communities": [
+        "HAE"
+      ],
+      "status": "update",
+      "deadline": "2027-12-01",
+      "impact": "Tenants using Seamless SSO can set the kerberosChannelBinding Graph policy to report-only or enabled; existing tenants stay unenforced until an admin opts in, and new tenants get it on by default after Dec 1, 2027. When enforced, Seamless SSO attempts without a valid channel binding (for example behind TLS inspection, or from Firefox) are rejected and users fall back to interactive sign-in. PRT-based SSO is not affected."
+    }
+  ]
 }
