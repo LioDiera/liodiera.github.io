@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "managed-ca-block-high-risk-service-principals",
+      "title": "Microsoft-managed Conditional Access policy to block high-risk service principals: report-only from week of Dec 22, on automatically week of Jan 21, 2027",
+      "url": "https://mc.merill.net/message/MC1602078",
+      "source": "Message Center MC1602078 / MC1602018 (status change of Dec 19 item)",
+      "published": "Dec 21, 2026",
+      "communities": [
+        "IDSP",
+        "AppEx"
+      ],
+      "status": "breaking",
+      "deadline": "2027-01-21",
+      "unconfirmed": true,
+      "impact": "Status change: rollout dates are now announced. Tenants that receive the notice get the policy in Report-only the week of December 22, 2026, and it switches to On the week of January 21, 2027 unless an admin sets it to On or Off first. Once on, token requests from high-risk single-tenant service principals are blocked, which can interrupt apps and automation; users, managed identities and multitenant apps aren't covered. Admins can review the Report-only tab in service principal sign-in logs and add exclusions, since exclusions in other policies don't carry over. The policy is documented on Microsoft Learn; the dates come from a Message Center mirror."
+    },
+    {
+      "id": "private-network-connector-1-5-5193-0",
+      "title": "Microsoft Entra private network connector 1.5.5193.0 released (manual install only)",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/reference-version-history",
+      "source": "Microsoft Learn – Private network connector version history",
+      "published": "Dec 21, 2026",
+      "communities": [
+        "HAE"
+      ],
+      "status": "update",
+      "impact": "Applies to application proxy and Private Access connector servers. Adds CPU, memory and TCP/UDP port charts to diagnostics, port usage metrics, better handling of Windows DNS suffix search list and devolution settings, and security hardening including update validation. Connectors aren't auto-updated to this version; admins install it from the download page in the Entra admin center."
+    },
+    {
+      "id": "universal-cae-device-user-risk-signals",
+      "title": "Universal Continuous Access Evaluation in Global Secure Access now also acts on device compliance and high user risk",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/concept-universal-continuous-access-evaluation",
+      "source": "Microsoft Entra blog | Microsoft Learn",
+      "published": "Dec 21, 2026",
+      "communities": [
+        "HAE",
+        "IDSP"
+      ],
+      "status": "update",
+      "impact": "When a device becomes noncompliant or ID Protection detects high user risk, Global Secure Access client users are asked to reauthenticate, and tunnels disconnect if they don't within two minutes. These signals need a matching Conditional Access policy (require compliant device, or a high user risk policy); without one, reauthentication is silent and the event isn't acted on. The Entra blog marks this as new but gives no release date or GA/preview status."
+    },
+    {
+      "id": "fido2-attestation-vendor-list-mds-302",
+      "title": "FIDO2 security key attestation list updated with more models (MDS version 302)",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/concept-fido2-hardware-vendor",
+      "source": "Microsoft Learn (doc update, via Entra.News Daily)",
+      "published": "Dec 22, 2026",
+      "communities": [
+        "SAM"
+      ],
+      "status": "update",
+      "impact": "Admins who enforce attestation or restrict keys by AAGUID can check newly listed models, including WebComm OETHenticator and YubiKey 5 FIPS Series with NFC (RC Preview). The entry for AAGUID 99ed6c29-4573-4847-816d-78ad8f1c75ef is now named Keyek FIDO2 Authenticator. No action is required for keys already in use."
+    }
+  ]
+}

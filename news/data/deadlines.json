@@ -36,6 +36,15 @@
       ]
     },
     {
+      "date": "2027-01-21",
+      "title": "Microsoft-managed CA policy \"Block high-risk service principals\" switches from Report-only to On (week of Jan 21, MC1602078)",
+      "url": "https://mc.merill.net/message/MC1602078",
+      "communities": [
+        "IDSP",
+        "AppEx"
+      ]
+    },
+    {
       "date": "2027-01-30",
       "title": "Microsoft Authenticator Credential Registration resource available for testing (passkey registration CA workaround)",
       "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-enable-authenticator-passkey#troubleshoot-passkeys-in-authenticator",
