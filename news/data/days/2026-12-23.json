@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "storm-3429-ivanti-app-credentials",
+      "title": "Microsoft: Storm-3429 is using stolen Ivanti ITSM app secrets to sign in to customer Entra tenants",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "source": "Microsoft Security Blog",
+      "published": "Dec 22, 2026",
+      "communities": [
+        "AppEx",
+        "IDSP"
+      ],
+      "status": "advisory",
+      "impact": "Affects tenants with app registrations whose secrets were stored in Ivanti ITSM cloud. Since December 18 the actor has signed in as those service principals (no user or MFA prompt involved), queried Microsoft Graph, searched mailboxes and, in some tenants, added secrets or certificates to other apps. Microsoft advises disabling sign-in for affected service principals, replacing their credentials, and reviewing service principal sign-ins and audit logs from December 17 onward. Only the tenant owner can rotate or disable these registrations; user-targeted Conditional Access policies don't apply to them."
+    },
+    {
+      "id": "dicker-data-csp-tap-delegated-admin",
+      "title": "Dicker Data CSP environments breached: attacker used Temporary Access Passes and delegated admin rights to reach customer tenants",
+      "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+      "source": "Dicker Data incident statement",
+      "published": "Dec 21, 2026 (press coverage Dec 22)",
+      "communities": [
+        "IDSP",
+        "SAM",
+        "AppEx"
+      ],
+      "status": "advisory",
+      "deadline": "2026-12-24",
+      "impact": "Applies to tenants managed through this Microsoft cloud distributor; it reports 62 tenancies across 53 partners were targeted on December 19-20. The intruder signed in with stolen credentials, got past MFA with Temporary Access Passes, then created accounts, assigned admin roles and reset passwords. Dicker Data asks partners to check for unrecognized accounts, role assignments, app registrations and MFA changes, and to export logs by December 24. The investigation is ongoing."
+    },
+    {
+      "id": "sms-voice-only-auth-strength-blocks",
+      "title": "SMS/voice retirement: Conditional Access authentication strengths that allow only SMS or voice will block sign-in, even for users with a passkey",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement-experience",
+      "source": "Microsoft Learn – What happens when Microsoft-provided SMS and voice retire",
+      "published": "Dec 23, 2026",
+      "communities": [
+        "IDSP",
+        "SAM"
+      ],
+      "status": "breaking",
+      "deadline": "2027-02-01",
+      "impact": "Clarified in the docs: once retirement applies to a user (from February 1, 2027; July 1, 2027 for Global Administrators and external users), a policy requiring a custom authentication strength with only SMS and/or voice blocks access immediately unless the user has moved to a supported telephony provider. Registering a passkey doesn't help unless the strength also allows passkeys (FIDO2). Admins can update these strengths before the date."
+    },
+    {
+      "id": "exo-smtp-auth-basic-disabled-default-jan2027",
+      "title": "Exchange Online: Basic authentication for SMTP AUTH off by default from late January 2027",
+      "url": "https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078",
+      "source": "Exchange Team Blog | Message Center MC1603745",
+      "published": "Dec 23, 2026 (blog Dec 16)",
+      "communities": [
+        "IDSP",
+        "AppEx"
+      ],
+      "status": "deprecation",
+      "deadline": "2027-01-29",
+      "impact": "Reminder now posted to Message Center: rollout runs from late January to mid-March 2027, with an act-by date of January 29. Apps, devices and scripts that send mail with a username and password stop working unless they move to OAuth or the mailbox is exempted. A self-service diagnostic can exempt up to 50 mailboxes until March 31, 2027; the SMTP AUTH Clients Submission report lists affected mailboxes."
+    },
+    {
+      "id": "private-network-connector-linux-preview-1-5-5195-0",
+      "title": "Private network connector for Linux (preview): version 1.5.5195.0 and deployment docs published; older preview can't register",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/reference-linux-connector-release-history",
+      "source": "Microsoft Learn – Linux connector version release history",
+      "published": "Dec 22, 2026",
+      "communities": [
+        "HAE"
+      ],
+      "status": "preview",
+      "impact": "Private Access connectors can run as a Docker container on Ubuntu 22.04 or later (amd64, not Ubuntu 26 or later in this version). Application proxy still needs the Windows connector. Private preview version 1.5.5093.0 can no longer complete new registrations; connectors already registered keep running and can be upgraded in place, with a brief traffic interruption."
+    },
+    {
+      "id": "gsa-home-network-support-preview-label-removed",
+      "title": "Private Access home network support no longer marked preview",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/how-to-configure-home-network-support",
+      "source": "Microsoft Learn (doc update, via Entra.News Daily)",
+      "published": "Dec 22, 2026",
+      "communities": [
+        "HAE"
+      ],
+      "status": "ga",
+      "impact": "Users whose home subnet overlaps a Private Access IP range can reach local printers, routers and similar devices without disconnecting the Global Secure Access client. An admin turns on 'Allow local subnet bypass' in the Private Access profile and the user turns on 'Prefer Local Network'. While it's on, corporate resources in the overlapping range aren't reachable from that network. RFC 1918 IPv4 only; mobile clients aren't supported."
+    },
+    {
+      "id": "passkey-campaign-android-native-apps",
+      "title": "Passkey registration campaigns now listed as supported in native Android apps",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-mfa-registration-campaign",
+      "source": "Microsoft Learn – Registration campaign",
+      "published": "Dec 22, 2026",
+      "communities": [
+        "SAM",
+        "IDSP"
+      ],
+      "status": "update",
+      "impact": "Users in scope of a passkey registration campaign can now be prompted in native Android apps as well as iOS apps and mobile browsers; the docs previously said Android apps weren't supported. App coverage on Android depends on the Microsoft app compatibility list."
+    }
+  ]
+}

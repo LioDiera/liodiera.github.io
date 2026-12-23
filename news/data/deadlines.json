@@ -45,6 +45,15 @@
       ]
     },
     {
+      "date": "2027-01-29",
+      "title": "Exchange Online: act-by date before SMTP AUTH Basic authentication is turned off by default (rollout late January to mid-March, MC1603745)",
+      "url": "https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078",
+      "communities": [
+        "IDSP",
+        "AppEx"
+      ]
+    },
+    {
       "date": "2027-01-30",
       "title": "Microsoft Authenticator Credential Registration resource available for testing (passkey registration CA workaround)",
       "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-enable-authenticator-passkey#troubleshoot-passkeys-in-authenticator",
@@ -90,6 +99,15 @@
       "title": "App provisioning: migrate gallery connectors from OAuth Authorization Code Grant to Client Credentials",
       "url": "https://learn.microsoft.com/entra/identity/saas-apps/facebook-work-accounts-provisioning-tutorial",
       "communities": [
+        "AppEx"
+      ]
+    },
+    {
+      "date": "2027-03-31",
+      "title": "Exchange Online: self-service SMTP AUTH Basic authentication exemptions end",
+      "url": "https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078",
+      "communities": [
+        "IDSP",
         "AppEx"
       ]
     },
