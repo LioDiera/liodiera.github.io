@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "id": "migrate-sms-voice-to-phone-sign-in-guide",
+      "title": "New guide: move SMS and voice users to Microsoft Authenticator passwordless phone sign-in before retirement",
+      "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-migrate-sms-voice-passwordless-phone-sign-in",
+      "source": "Microsoft Learn",
+      "published": "Dec 23, 2026",
+      "communities": [
+        "IDSP",
+        "SAM"
+      ],
+      "status": "retirement",
+      "deadline": "2027-02-01",
+      "impact": "Affects tenants with users who still rely on Microsoft-provided SMS or voice. Retirement starts rolling out February 1, 2027 (July 1, 2027 for Global Administrators and external users). The registration campaign sets up Authenticator push, not phone sign-in, so users must activate phone sign-in in the app, which also requires device registration. An authentication strength doesn't enroll them: users without an allowed method are blocked once it is enforced. Microsoft still recommends phishing-resistant methods such as passkeys where possible."
+    },
+    {
+      "id": "rmau-cross-tenant-sync-exemption",
+      "title": "Restricted management administrative units: cross-tenant synchronization documented as exempt from the protection",
+      "url": "https://learn.microsoft.com/entra/identity/role-based-access-control/admin-units-restricted-management#cross-tenant-synchronization",
+      "source": "Microsoft Learn",
+      "published": "Dec 23, 2026",
+      "communities": [
+        "General"
+      ],
+      "status": "update",
+      "impact": "Affects tenants that use restricted management administrative units together with cross-tenant synchronization. The docs now state that the sync service (Microsoft.Azure.SyncFabric), running app-only, can by design delete protected users and change the membership of protected security groups. Microsoft advises reviewing sync scope and provisioning settings instead of relying on the administrative unit alone."
+    },
+    {
+      "id": "connect-staging-mdmappid-hybrid-devices",
+      "title": "Entra Connect: retained mdmAppId on hybrid joined devices can cause differences between active and staging servers",
+      "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-staging-server#staging-mode",
+      "source": "Microsoft Learn",
+      "published": "Dec 23, 2026",
+      "communities": [
+        "CDI",
+        "HAE"
+      ],
+      "status": "update",
+      "impact": "Affects admins comparing an existing Entra Connect server with a newly installed one. After a hybrid joined device is deprovisioned from Intune, an import can keep the old mdmAppId value in the connector space, which may show up as different pending displayName updates. For retired devices, the docs say to accept the differences or, preferably, remove the objects from sync scope."
+    }
+  ]
+}
