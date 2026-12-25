@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "clickdimensions-entra-app-secrets",
+      "title": "Click (formerly ClickDimensions): platform still offline; customers told to delete the app's client secret in Entra ID and review sign-ins from December 18",
+      "url": "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4",
+      "source": "Click status page",
+      "published": "Dec 24, 2026 (latest update; incident opened Dec 21)",
+      "communities": [
+        "AppEx",
+        "IDSP"
+      ],
+      "status": "advisory",
+      "impact": "Affects tenants with a Click app registration for Dynamics 365. Click asks Dynamics 365 Online customers to delete the existing client secret, not to enter a replacement in Click until it confirms that is safe, and to check Entra sign-in logs, audit logs and application owners for unrecognized activity since December 18. Its December 24 update leaves this guidance unchanged and the service offline, so the integration doesn't work meanwhile. Press reports citing Huntress describe misuse of these secrets in 18 tenants, including new secrets added to other apps in one tenant; Click has not confirmed how credentials were obtained."
+    }
+  ]
+}
