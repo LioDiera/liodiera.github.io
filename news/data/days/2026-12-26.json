@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": "mspbots-entra-app-credentials",
+      "title": "MSPbots breach: current and former customers told to revoke its API keys and Microsoft 365 app access",
+      "url": "https://smtpedia.com/mspbots-breach-revoke-api-keys-microsoft-365-entra-apps/",
+      "source": "SMTPedia, citing MSPbots and Huntress; disclosure also reported by Hudu",
+      "published": "Dec 25, 2026",
+      "communities": [
+        "AppEx",
+        "IDSP"
+      ],
+      "status": "advisory",
+      "unconfirmed": true,
+      "impact": "Affects tenants, including former customers, that still have MSPbots enterprise applications or consents. Per press coverage, Huntress saw malicious use of MSPbots Entra applications on December 25 and disabled more than 1,000 of them in tenants it protects, so MSPbots integrations there stop working. Reported steps: remove the MSPbots enterprise applications and their consents, rotate secrets they used, and keep Entra sign-in and audit logs from December 23 onward. Hudu says MSPbots is still investigating and has not confirmed what was accessed."
+    },
+    {
+      "id": "dicker-data-csp-tap-delegated-admin",
+      "title": "Dicker Data incident update: high-privilege delegated admin (GDAP) relationships being terminated; reduced Azure roles documented",
+      "url": "https://www.dickerdata.com.au/blog/key-updates-to-gdap-and-azure-permissions",
+      "source": "Dicker Data blog",
+      "published": "Dec 24, 2026 (follow-up to the Dec 21 incident statement)",
+      "communities": [
+        "IDSP",
+        "AppEx"
+      ],
+      "status": "advisory",
+      "impact": "New since the December 21 statement: the distributor is ending delegated admin relationships it considers high privilege or higher risk, mainly Microsoft default GDAP ones, and says affected customers will be notified. It states that licensing, ordering and billing are unaffected and that new GDAP requests should be approved only for a specific support need. Partners can optionally replace its Owner role on Azure subscriptions with Reader plus Support Request Contributor. No dates are given."
+    }
+  ]
+}
