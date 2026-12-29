@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "halopsa-halo2shell-m365-integration-secrets",
+      "title": "HaloPSA flaw (Halo2Shell, CVE-2026-160777) exploited on self-hosted servers that can store Microsoft 365 integration secrets",
+      "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+      "source": "Huntress | Halo checklist (usehalo.com) | CVE number per ITdaily",
+      "published": "Dec 28, 2026",
+      "communities": [
+        "AppEx",
+        "IDSP"
+      ],
+      "status": "advisory",
+      "impact": "Not a flaw in Entra ID. Affects organizations that self-host HaloPSA, and customers whose IT provider does: the server can hold credentials for connected tenants, including Microsoft 365. Versions before 2.250.115 (stable) and 2.264.9 (beta) can be taken over without signing in. Huntress saw exploitation against one organization on December 28 and contained it; Halo says its hosted instances are patched. If compromise is found, Huntress advises rotating every secret stored in HaloPSA, including Microsoft 365 ones. Customers of affected providers can review sign-ins, admin accounts and app consents tied to that provider."
+    }
+  ]
+}

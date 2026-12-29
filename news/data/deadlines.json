@@ -87,6 +87,14 @@
       ]
     },
     {
+      "date": "2027-02-23",
+      "title": "Microsoft Graph PowerShell 2.36.0 and earlier: browser-based interactive sign-in with the default app stops working (update to 2.37.0 or later)",
+      "url": "https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/",
+      "communities": [
+        "AppEx"
+      ]
+    },
+    {
       "date": "2027-03-01",
       "title": "SSPR requires registered authentication methods (enforcement in March 2027, MC1325414)",
       "url": "https://mc.merill.net/message/MC1325414",
