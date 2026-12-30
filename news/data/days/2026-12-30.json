@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "synnex-australia-partner-access-azure-tokens",
+      "title": "Synnex Australia: partner login used to get Azure tokens in at least 426 customer tenants; distributor removes its delegated access",
+      "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability",
+      "source": "Huntress support article, as reported by CIAOPS, CyberNova and Huntaway",
+      "published": "Dec 29, 2026 (latest reports; incident Dec 27)",
+      "communities": [
+        "IDSP",
+        "General"
+      ],
+      "status": "advisory",
+      "unconfirmed": true,
+      "impact": "Affects tenants with a delegated admin (GDAP) relationship to Synnex Australia, including through a reseller; it is a separate company from TD SYNNEX. Huntress reports a technician login obtained Azure tokens in at least 426 tenants it protects, and Key Vault tokens in 20, on December 27. Synnex is reported to have removed its own access to customer accounts. Reported steps: check Partner relationships, block the Synnex tenant with a Conditional Access policy for service provider users (the session had already passed MFA), and review Azure role assignments separately, since ending GDAP doesn't remove them. Entra ID Free keeps sign-in logs for seven days, so records from December 27 start expiring on January 3."
+    },
+    {
+      "id": "entra-connect-cve-2026-20961",
+      "title": "Entra Connect elevation of privilege (CVE-2026-20961): Microsoft corrected the fixed version, now listed as 2.6.84.0",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20961",
+      "source": "MSRC Security Update Guide (revision 1.1)",
+      "published": "Dec 29, 2026 (first published Dec 8)",
+      "communities": [
+        "HAE"
+      ],
+      "status": "advisory",
+      "impact": "Status change: MSRC revised the fixed version number and calls the revision informational only. Hybrid tenants can compare their Entra Connect Sync version with 2.6.84.0. The fix blocks hard matching when the cloud account has an assigned or eligible Entra role or is already linked to an on-premises object; affected accounts show InvalidHardMatch sync errors. MSRC lists the flaw as publicly disclosed and not exploited. Separately, Microsoft Learn requires version 2.6.84.0 or later plus application-based authentication by April 7, 2027, after which synchronization stops on servers that don't meet both."
+    },
+    {
+      "id": "sssd-entra-idp-group-mapping-cve-2026-146567",
+      "title": "Linux SSSD with Entra ID: group name mapping flaw can give root (CVE-2026-146567); MSRC entry for Azure Linux revised",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-146567",
+      "source": "MSRC Security Update Guide (revision 2.0) | Red Hat CVE page",
+      "published": "Dec 29, 2026 (first published by MSRC Dec 19)",
+      "communities": [
+        "CDI"
+      ],
+      "status": "advisory",
+      "impact": "Affects Linux hosts that sign users in through SSSD's Entra ID provider (id_provider = idp) with default short group names. A tenant user who can create a security group named like a privileged local group can gain root at sign-in. MSRC lists sssd 2.12.0-11.azl4 as the fixed Azure Linux build. Red Hat says RHEL 6 to 9 aren't affected and gives a mitigation: set use_fully_qualified_names = True and restart SSSD, which can break scripts or permissions that rely on short names."
+    },
+    {
+      "id": "gsa-macos-client-1-1-26090806",
+      "title": "Global Secure Access client for macOS 1.1.26090806 released",
+      "url": "https://learn.microsoft.com/entra/global-secure-access/reference-macos-client-release-history",
+      "source": "Microsoft Learn – macOS client release notes",
+      "published": "Dec 29, 2026",
+      "communities": [
+        "HAE"
+      ],
+      "status": "update",
+      "impact": "Adds support for internal source IP addresses in Cloud Firewall scenarios, and shows Intelligent Local Access private network details plus the forwarding profile name and ID in Advanced Diagnostics. Also includes security, accessibility and bug fixes. Admins download it from the Microsoft Entra admin center; the release notes don't state a required action."
+    }
+  ]
+}

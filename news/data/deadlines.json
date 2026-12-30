@@ -87,6 +87,14 @@
       ]
     },
     {
+      "date": "2027-02-02",
+      "title": "Entra Connect Sync 2.5.190.0 reaches end of support",
+      "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-version-history",
+      "communities": [
+        "HAE"
+      ]
+    },
+    {
       "date": "2027-02-23",
       "title": "Microsoft Graph PowerShell 2.36.0 and earlier: browser-based interactive sign-in with the default app stops working (update to 2.37.0 or later)",
       "url": "https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/",
@@ -100,6 +108,14 @@
       "url": "https://mc.merill.net/message/MC1325414",
       "communities": [
         "IDSP"
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "title": "Entra Connect Sync 2.6.1.0 reaches end of support",
+      "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-version-history",
+      "communities": [
+        "HAE"
       ]
     },
     {
@@ -117,6 +133,14 @@
       "communities": [
         "IDSP",
         "AppEx"
+      ]
+    },
+    {
+      "date": "2027-04-07",
+      "title": "Entra Connect Sync must be on 2.6.84.0 or later with application-based authentication, or synchronization stops",
+      "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/harden-update-ad-fs-pingfederate",
+      "communities": [
+        "HAE"
       ]
     },
     {
