@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": "synnex-australia-partner-access-azure-tokens",
+      "title": "Synnex Australia confirms unauthorized access to customer tenants and says it removed its delegated admin (GDAP) access for all partners",
+      "url": "https://www.synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security",
+      "source": "Synnex Australia notice to CSP partners | Huntress support article (tenant counts)",
+      "published": "Dec 29, 2026 (vendor statement; incident Dec 27)",
+      "communities": [
+        "IDSP",
+        "General"
+      ],
+      "status": "advisory",
+      "impact": "Status change: the distributor has now confirmed the incident itself. It says the activity in some customer tenants included access to Azure Key Vault and Azure Resource Manager. Tenants linked to Synnex, including through a reseller, may see the partner relationship end. Huntress notes that removing GDAP doesn't remove Azure role assignments, so those need a separate check, and secrets in any vault that was accessed need replacing. Entra ID Free keeps sign-in logs for seven days, so records from December 27 start expiring on January 3."
+    },
+    {
+      "id": "clickdimensions-entra-app-secrets",
+      "title": "Click (formerly ClickDimensions) update: review Entra ID and Dynamics logs from December 16, two days earlier than before",
+      "url": "https://status.clickdimensions.com/incidents/ssjkfrq1f1h4",
+      "source": "Click status page",
+      "published": "Dec 30, 2026 (latest update; incident opened Dec 21)",
+      "communities": [
+        "AppEx",
+        "IDSP"
+      ],
+      "status": "advisory",
+      "impact": "New in this update: the review period now starts December 16 (previously December 18). Click says it can't determine what was accessed inside customer environments and asks customers to investigate themselves. Checks include sign-in and audit logs for the Click app registration and its service account, new credentials, permission or owner changes, and any roles beyond Dynamics 365 System Administrator. The status page lists IP ranges and user agents tied to the activity, and says their absence doesn't rule out access."
+    },
+    {
+      "id": "defender-attack-disruption-disable-service-principal",
+      "title": "Defender XDR attack disruption can automatically disable a compromised app's service principal in Entra ID (preview)",
+      "url": "https://learn.microsoft.com/defender-xdr/automatic-attack-disruption#app-compromise",
+      "source": "Microsoft Learn – What's new in Microsoft Defender XDR",
+      "published": "Dec 29, 2026 (doc update)",
+      "communities": [
+        "AppEx",
+        "IDSP"
+      ],
+      "status": "preview",
+      "impact": "Affects tenants that use Defender XDR automatic attack disruption. When Defender determines that an attacker is using a compromised app with an agentic offensive framework, it can disable that app's service principal, and sign-ins that depend on it stop working. The action appears on the Defender incident page, and the DisruptionAndResponseEvents table records whether it succeeded, failed or was skipped."
+    },
+    {
+      "id": "pim-for-groups-automatic-enablement",
+      "title": "PIM for Groups: docs now say groups are enabled automatically, and it can't be undone",
+      "url": "https://learn.microsoft.com/entra/id-governance/privileged-identity-management/concept-pim-for-groups#groups-enabled-in-privileged-identity-management",
+      "source": "Microsoft Learn (doc update, via Entra.News Daily)",
+      "published": "Dec 30, 2026",
+      "communities": [
+        "General"
+      ],
+      "status": "update",
+      "impact": "Affects admins who use Privileged Identity Management for group membership or ownership. A group is enabled in PIM when an assignment is added through PIM or its PIM policy is changed; the separate discover-and-onboard step was removed from the docs. Existing active members keep their access, and the group then appears under the 'Show only PIM enabled groups' filter."
+    }
+  ]
+}
