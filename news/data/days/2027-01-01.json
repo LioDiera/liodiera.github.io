@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": "foxit-admin-console-entra-client-secrets",
+      "title": "Foxit Admin Console breach exposed customer credentials: delete the Entra ID client secret used for Foxit directory sync",
+      "url": "https://www.foxit.com/support/security-advisories/",
+      "source": "Foxit security advisory",
+      "published": "Dec 31, 2026",
+      "communities": [
+        "AppEx",
+        "IDSP"
+      ],
+      "status": "advisory",
+      "impact": "Affects tenants with an app registration for Foxit directory sync, and possibly those using Foxit SAML SSO. Foxit says attackers used a cross-tenant flaw to reach some customers' integration settings and credentials, and it has seen unauthorized sign-ins to Entra ID applications. The hotfix doesn't revoke existing credentials. Foxit tells directory sync customers to delete every Foxit client secret even without signs of misuse, and not to create a new one or resume sync until its advisory says it is safe. It also advises reviewing the app's service principal sign-ins (known attacker IP 149.88.98.71, but not only that address), permissions and audit logs. Deleting the secret stops directory sync but doesn't disable SAML sign-in; separate SAML guidance is pending."
+    }
+  ]
+}
